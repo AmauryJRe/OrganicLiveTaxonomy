@@ -1,0 +1,4 @@
+package OLT.Branch.Eukaryote.Animalia.Platyhelminthes;
+
+public interface Platyhelminthes {
+}
