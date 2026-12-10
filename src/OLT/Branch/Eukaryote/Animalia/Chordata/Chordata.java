@@ -1,13 +1,13 @@
 package OLT.Branch.Eukaryote.Animalia.Chordata;
 
 public interface Chordata {
-    String Phylum = OLT.Branch.Eukaryote.Animalia.Chordata.Phylum.Chordata.name();
-    String Subphylum = OLT.Branch.Eukaryote.Animalia.Chordata.Subphylum.Vertebrata.name();
-    String Class = Subclass.Mammalia.name();
+    public final String Phylum = GeneralAttributes.Phylum.Chordata.name();
+   public final String Subphylum = GeneralAttributes.Subphylum.Vertebrata.name();
+    public final String Subclass = GeneralAttributes.Subclass.Mammalia.name();
     String Order = "";
     String Suborder = "";
     String Family = "";
-    //    String SubFamily = "";
+    String SubFamily = "";
     String Genus = "";
     String Species = "";
 
